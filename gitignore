@@ -1,0 +1,21 @@
+# Python and notebook temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Large raw source data
+/data/raw/*.csv.gz
+
+# Large processed expression matrices
+/data/processed/*.h5
+*.h5ad
+
+# Large intermediate analysis objects
+/results/objects/
+
+# Large duplicated LIANA exports
+/results/tables/notebook_07/liana_all_samples_long.csv
+/results/tables/notebook_07/samplewise_liana/liana_all_samples_long.csv
+/results/tables/notebook_07/liana_donor_interaction_data.csv
+/results/tables/notebook_07/liana_interaction_detection_matrix.csv
